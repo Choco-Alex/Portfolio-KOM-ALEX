@@ -4,7 +4,7 @@ import {
   Database,
   Wrench,
   Code2,
-//   Palette,
+  //   Palette,
   GitBranch,
   Terminal,
 } from "lucide-react";
@@ -30,7 +30,7 @@ const skillGroups = [
     subtitle: "Logique serveur et développement applicatif",
     icon: Server,
     color: "violet",
-    skills: ["PHP", "API REST", "Architecture backend"],
+    skills: ["PHP", "NodeJS", "API REST", "Architecture backend"],
   },
   {
     title: "Bases de données",
