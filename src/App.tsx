@@ -44,9 +44,9 @@ function App() {
         <Skills />
       </Reveal>
 
-      <Reveal delay={0.1}>
+      {/* <Reveal delay={0.1}>
         <Projects />
-      </Reveal>
+      </Reveal> */}
 
       <Reveal delay={0.1}>
         <Experience />
