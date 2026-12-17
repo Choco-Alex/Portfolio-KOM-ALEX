@@ -20,7 +20,7 @@ function Reveal({ children, delay = 0, distance = 35 }: RevealProps) {
       }}
       viewport={{
         once: true,
-        amount: 0.15,
+        amount: "some",
       }}
       transition={{
         duration: 0.7,
