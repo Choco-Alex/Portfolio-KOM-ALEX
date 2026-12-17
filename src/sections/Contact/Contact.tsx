@@ -130,7 +130,7 @@ function Contact() {
                   <div>
                     <p className="text-sm font-semibold">Email</p>
                     <p className="mt-1 break-all text-sm text-slate-400">
-                      Votre adresse email
+                      alexchoco799@gmail.com
                     </p>
                   </div>
                 </div>
@@ -142,7 +142,7 @@ function Contact() {
 
                   <div>
                     <p className="text-sm font-semibold">Localisation</p>
-                    <p className="mt-1 text-sm text-slate-400">À compléter</p>
+                    <p className="mt-1 text-sm text-slate-400">Bonamoussadi, Sable</p>
                   </div>
                 </div>
 
