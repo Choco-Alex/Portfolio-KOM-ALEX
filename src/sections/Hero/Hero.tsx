@@ -42,7 +42,7 @@ function Hero() {
             </span>
 
             <span className="text-xs font-semibold tracking-wide text-emerald-700 dark:text-emerald-400">
-              DÉVELOPPEUR WEB & MOBILE
+              DÉVELOPPEUR WEB & MOBILE & En formation Hackeur Ethique
             </span>
           </div>
 
@@ -170,7 +170,7 @@ function Hero() {
                     Creative Developer
                   </p>
                   <p className="text-xs text-slate-500 dark:text-slate-400">
-                    Web & Mobile
+                    Web & Mobile & Ethical Hacker in training
                   </p>
                 </div>
               </div>
