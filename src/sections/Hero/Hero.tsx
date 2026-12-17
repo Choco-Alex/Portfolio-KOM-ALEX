@@ -13,8 +13,9 @@ const technologies = [
   "React",
   "TypeScript",
   "JavaScript",
+  "NodeJS",
   "Flutter",
-  "PHP",
+  "Laravel",
   "MySQL",
   "Tailwind CSS",
 ];
